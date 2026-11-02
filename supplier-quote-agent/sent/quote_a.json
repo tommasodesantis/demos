@@ -1,0 +1,10 @@
+{
+  "to": "sales@alphapharma.example",
+  "subject": "Re: quote for Amoxicillin 500mg capsules",
+  "body": "Thank you for the quote on Amoxicillin 500mg capsules (blister 10x10, 18.9 USD). It fits our requirements. Please send the sample and the full certification file.",
+  "risk": "low",
+  "flags": [],
+  "status": "approved",
+  "source": "quote_a.txt",
+  "approved_by": "reviewer"
+}

@@ -1,0 +1,11 @@
+{
+  "to": "info@gammamed.example",
+  "subject": "Re: quote for Paracetamol 500 mg tablets",
+  "body": "Thank you for the quote on Paracetamol 500 mg tablets. Before we go further we need to clarify: lead time 60 days, target 45. Can you confirm or revise?",
+  "risk": "high",
+  "flags": [
+    "lead time 60 days, target 45"
+  ],
+  "status": "pending",
+  "source": "quote_c.txt"
+}

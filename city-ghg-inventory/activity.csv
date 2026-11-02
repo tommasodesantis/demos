@@ -1,0 +1,7 @@
+id,sector_ref,sector,fuel,amount,unit,source,data_quality
+A1,I.1.1,Residential buildings,natural_gas,2100.0,TJ,synthetic utility sales table,M
+A2,I.1.2,Residential buildings,electricity,610.0,GWh,synthetic utility sales table,M
+A3,I.2.1,Commercial buildings,natural_gas,900.0,TJ,synthetic utility sales table,M
+A4,I.2.2,Commercial buildings,electricity,780.0,GWh,synthetic utility sales table,M
+A5,II.1.1,On-road transport,motor_gasoline,1450.0,TJ,"synthetic fuel sales, adjusted by share inside city",L
+A6,II.1.1,On-road transport,diesel,1900.0,TJ,"synthetic fuel sales, adjusted by share inside city",L

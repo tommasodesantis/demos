@@ -1,0 +1,16 @@
+{
+  "paths": 20000,
+  "npv_p10_musd": -803.6673545173203,
+  "npv_p50_musd": -26.868909561203157,
+  "npv_p90_musd": 980.2883047896496,
+  "prob_npv_negative": 0.51665,
+  "irr_median": 0.07887613153607675,
+  "irr_share_computed": 0.98225,
+  "rank_correlation_with_npv": {
+    "head grade": 0.7884250168710624,
+    "recovery": 0.04425490860113726,
+    "capex": -0.2345774061059435,
+    "opex per t ore": -0.15317238193993093,
+    "average Cu price": 0.4818440640361101
+  }
+}

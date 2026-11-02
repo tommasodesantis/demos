@@ -1,0 +1,6 @@
+From: sales@alphapharma.example
+Product: Amoxicillin 500mg capsules
+Pack: blister 10x10
+Price: 18.9 USD
+Lead time: 30 days
+Certification: WHO-PQ, GMP

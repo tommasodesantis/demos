@@ -1,0 +1,5 @@
+name,email,phone,manager,title
+Anna Keller,anna.keller@alpenwerk.example,+43 660 1234567,Bruno Maier,Head of Operations
+Bruno Maier,bruno.maier@alpenwerk.example,+43 660 7654321,,Managing Director
+Clara Weiss,clara.weiss@alpenwerk.example,+43 660 5550142,Bruno Maier,Account Manager
+David Roth,david.roth@alpenwerk.example,+43 660 5550177,Anna Keller,Logistics Planner

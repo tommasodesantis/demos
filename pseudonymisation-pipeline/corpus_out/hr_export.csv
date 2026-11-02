@@ -1,0 +1,5 @@
+name,email,phone,manager,title
+Greta Vogel,greta.vogel@example.org,+43 660 2255767,Luca Reiter,Head of Operations
+Luca Reiter,luca.reiter@example.org,+43 660 2681374,,Managing Director
+Pavel Lindqvist,pavel.lindqvist@example.org,+43 660 5848335,Luca Reiter,Account Manager
+Elias Reiter,elias.reiter@example.org,+43 660 1086589,Greta Vogel,Logistics Planner

@@ -1,0 +1,2 @@
+Ticket 4411, opened by Clara Weiss, assigned to D. Roth.
+Customer: Northfield Logistics. Escalation contact: Maier, Bruno (bruno.maier@alpenwerk.example).

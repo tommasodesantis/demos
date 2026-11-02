@@ -1,0 +1,13 @@
+{
+  "channel": "ops",
+  "messages": [
+    {
+      "user": "Elias Reiter",
+      "text": "Greta asked me to rebook the Thursday slot, her number is +43 660 2255767."
+    },
+    {
+      "user": "Pavel Lindqvist",
+      "text": "Luca Reiter approved it. Talbrook Systems pays the extra day."
+    }
+  ]
+}

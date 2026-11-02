@@ -1,0 +1,13 @@
+{
+  "to": "sales@deltagenerics.example",
+  "subject": "Re: quote for Amoxicillin 500 mg capsules",
+  "body": "Thank you for the quote on Amoxicillin 500 mg capsules. Before we go further we need to clarify: pack differs: bottle 100 vs blister 10x10; price 24.0 is over 20% above reference 18.0; WHO-PQ not stated. Can you confirm or revise?",
+  "risk": "high",
+  "flags": [
+    "pack differs: bottle 100 vs blister 10x10",
+    "price 24.0 is over 20% above reference 18.0",
+    "WHO-PQ not stated"
+  ],
+  "status": "pending",
+  "source": "quote_d.txt"
+}

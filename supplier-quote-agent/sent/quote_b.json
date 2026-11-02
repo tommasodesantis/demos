@@ -1,0 +1,10 @@
+{
+  "to": "export@betalabs.example",
+  "subject": "Re: quote for Oral rehydration salts",
+  "body": "Thank you for the quote on Oral rehydration salts (sachet 20.5 g, 0.085 USD). It fits our requirements. Please send the sample and the full certification file.",
+  "risk": "low",
+  "flags": [],
+  "status": "approved",
+  "source": "quote_b.txt",
+  "approved_by": "reviewer"
+}

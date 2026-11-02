@@ -1,0 +1,19 @@
+{"t": 1793629377, "step": "extract", "file": "quote_a.txt", "offer": {"product": "Amoxicillin 500mg capsules", "pack": "blister 10x10", "price": 18.9, "currency": "USD", "lead_days": 30, "certs": ["WHO-PQ", "GMP"]}}
+{"t": 1793629377, "step": "match", "file": "quote_a.txt", "matched": "Amoxicillin 500 mg capsules"}
+{"t": 1793629377, "step": "assess", "file": "quote_a.txt", "flags": []}
+{"t": 1793629377, "step": "draft", "file": "quote_a.txt", "risk": "low"}
+{"t": 1793629377, "step": "extract", "file": "quote_b.txt", "offer": {"product": "Oral rehydration salts", "pack": "sachet 20.5 g", "price": 0.085, "currency": "USD", "lead_days": 40, "certs": ["GMP"]}}
+{"t": 1793629377, "step": "match", "file": "quote_b.txt", "matched": "Oral rehydration salts"}
+{"t": 1793629377, "step": "assess", "file": "quote_b.txt", "flags": []}
+{"t": 1793629377, "step": "draft", "file": "quote_b.txt", "risk": "low"}
+{"t": 1793629377, "step": "extract", "file": "quote_c.txt", "offer": {"product": "Paracetamol 500 mg tablets", "pack": "blister 10x10", "price": 7.1, "currency": "USD", "lead_days": 60, "certs": ["GMP"]}}
+{"t": 1793629377, "step": "match", "file": "quote_c.txt", "matched": "Paracetamol 500 mg tablets"}
+{"t": 1793629377, "step": "assess", "file": "quote_c.txt", "flags": ["lead time 60 days, target 45"]}
+{"t": 1793629377, "step": "draft", "file": "quote_c.txt", "risk": "high"}
+{"t": 1793629377, "step": "extract", "file": "quote_d.txt", "offer": {"product": "Amoxicillin 500 mg capsules", "pack": "bottle 100", "price": 24.0, "currency": "USD", "lead_days": 35, "certs": ["GMP"]}}
+{"t": 1793629377, "step": "match", "file": "quote_d.txt", "matched": "Amoxicillin 500 mg capsules"}
+{"t": 1793629377, "step": "assess", "file": "quote_d.txt", "flags": ["pack differs: bottle 100 vs blister 10x10", "price 24.0 is over 20% above reference 18.0", "WHO-PQ not stated"]}
+{"t": 1793629377, "step": "draft", "file": "quote_d.txt", "risk": "high"}
+{"t": 1793629377, "step": "sent", "draft": "quote_a", "by": "reviewer", "risk": "low"}
+{"t": 1793629377, "step": "sent", "draft": "quote_b", "by": "reviewer", "risk": "low"}
+{"t": 1793629377, "step": "refused", "draft": "quote_d", "reason": "high risk needs an explicit person"}

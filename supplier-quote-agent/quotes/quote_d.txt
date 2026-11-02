@@ -1,0 +1,6 @@
+From: sales@deltagenerics.example
+Product: Amoxicillin 500 mg capsules
+Pack: bottle 100
+Price: 24.0 USD
+Lead time: 35 days
+Certification: GMP

@@ -1,0 +1,6 @@
+From: info@gammamed.example
+Product: Paracetamol 500 mg tablets
+Pack: blister 10x10
+Price: 7.1 USD
+Lead time: 60 days
+Certification: GMP

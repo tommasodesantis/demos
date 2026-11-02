@@ -1,0 +1,2 @@
+Ticket 4411, opened by Pavel Lindqvist, assigned to E. Reiter.
+Customer: Rivermark Freight. Escalation contact: Reiter, Luca (luca.reiter@example.org).

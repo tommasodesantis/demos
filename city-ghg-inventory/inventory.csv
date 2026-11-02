@@ -1,0 +1,7 @@
+id,sector_ref,sector,fuel,amount,unit,factor,factor_unit,t_co2,method,activity_source,factor_source,data_quality
+A1,I.1.1,Residential buildings,natural_gas,2100.0,TJ,56100.0,kg CO2/TJ,117810.0,"activity x factor, GPC BASIC, CO2 only",synthetic utility sales table,IPCC 2006 Guidelines Vol. 2 Ch. 2 Table 2.2 default,M
+A2,I.1.2,Residential buildings,electricity,610.0,GWh,250.0,kg CO2/MWh,152500.0,"activity x factor, GPC BASIC, CO2 only",synthetic utility sales table,PLACEHOLDER: replace with the national grid factor for the inventory year,M
+A3,I.2.1,Commercial buildings,natural_gas,900.0,TJ,56100.0,kg CO2/TJ,50490.0,"activity x factor, GPC BASIC, CO2 only",synthetic utility sales table,IPCC 2006 Guidelines Vol. 2 Ch. 2 Table 2.2 default,M
+A4,I.2.2,Commercial buildings,electricity,780.0,GWh,250.0,kg CO2/MWh,195000.0,"activity x factor, GPC BASIC, CO2 only",synthetic utility sales table,PLACEHOLDER: replace with the national grid factor for the inventory year,M
+A5,II.1.1,On-road transport,motor_gasoline,1450.0,TJ,69300.0,kg CO2/TJ,100485.0,"activity x factor, GPC BASIC, CO2 only","synthetic fuel sales, adjusted by share inside city",IPCC 2006 Guidelines Vol. 2 Ch. 2 Table 2.2 default,L
+A6,II.1.1,On-road transport,diesel,1900.0,TJ,74100.0,kg CO2/TJ,140790.0,"activity x factor, GPC BASIC, CO2 only","synthetic fuel sales, adjusted by share inside city",IPCC 2006 Guidelines Vol. 2 Ch. 2 Table 2.2 default (gas/diesel oil),L

@@ -1,0 +1,5 @@
+fuel,value,unit,source
+natural_gas,56100,kg CO2/TJ,IPCC 2006 Guidelines Vol. 2 Ch. 2 Table 2.2 default
+motor_gasoline,69300,kg CO2/TJ,IPCC 2006 Guidelines Vol. 2 Ch. 2 Table 2.2 default
+diesel,74100,kg CO2/TJ,IPCC 2006 Guidelines Vol. 2 Ch. 2 Table 2.2 default (gas/diesel oil)
+electricity,250,kg CO2/MWh,PLACEHOLDER: replace with the national grid factor for the inventory year

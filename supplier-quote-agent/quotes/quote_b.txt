@@ -1,0 +1,6 @@
+From: export@betalabs.example
+Product: Oral rehydration salts
+Pack: sachet 20.5 g
+Price: 0.085 USD
+Lead time: 40 days
+Certification: GMP

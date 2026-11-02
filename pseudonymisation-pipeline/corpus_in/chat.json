@@ -1,0 +1,13 @@
+{
+  "channel": "ops",
+  "messages": [
+    {
+      "user": "David Roth",
+      "text": "Anna asked me to rebook the Thursday slot, her number is +43 660 1234567."
+    },
+    {
+      "user": "Clara Weiss",
+      "text": "Bruno Maier approved it. Alpenwerk GmbH pays the extra day."
+    }
+  ]
+}
