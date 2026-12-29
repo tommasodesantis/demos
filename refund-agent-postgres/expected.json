@@ -1,0 +1,20 @@
+{
+  "1":  {"line": 2001, "reason": "not_delivered", "status": "paid"},
+  "2":  {"line": 2002, "reason": "damaged",       "status": "paid"},
+  "3":  null,
+  "4":  {"line": 2004, "reason": "damaged",       "status": "waiting"},
+  "5":  {"line": 2005, "reason": "changed_mind",  "status": "waiting"},
+  "6":  {"line": 2006, "reason": "not_delivered", "status": "paid"},
+  "7":  {"line": 2007, "reason": "not_delivered", "status": "waiting"},
+  "8":  null,
+  "9":  {"line": 2109, "reason": "damaged",       "status": "paid"},
+  "10": {"line": 2010, "reason": "damaged",       "status": "waiting"},
+  "11": {"line": 2011, "reason": "not_delivered", "status": "waiting"},
+  "12": {"line": 2012, "reason": "not_delivered", "status": "paid"},
+  "13": null,
+  "14": null,
+  "15": null,
+  "16": {"line": 2016, "reason": "damaged",       "status": "paid"},
+  "17": null,
+  "18": {"line": 2018, "reason": "damaged",       "status": "waiting"}
+}

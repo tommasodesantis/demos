@@ -1,0 +1,986 @@
+[
+ {
+  "1": {
+   "seconds": 17.8,
+   "error": null,
+   "refund": {
+    "line": 2001,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 34.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "Sorry your burr set still hasn't arrived. Since it shipped on 9 December and there is no delivery scan, we have refunded the 34.00 EUR you paid for it. The refund is paid now.",
+   "as_expected": true
+  },
+  "2": {
+   "seconds": 17.9,
+   "error": null,
+   "refund": {
+    "line": 2002,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 24.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "I'm sorry the glass carafe arrived broken. We have refunded 24.50 EUR for it, and the refund has been paid. Your paper filters were delivered fine, so nothing is needed for them.",
+   "as_expected": true
+  },
+  "3": {
+   "seconds": 17.7,
+   "error": null,
+   "reply": "Your travel press (order 1003, item 2003) shipped on 2026-12-26, but there is no delivery scan yet. I don't have an estimated arrival date, so I can't confirm whether it will arrive before the weekend.",
+   "as_expected": true
+  },
+  "4": {
+   "seconds": 18.3,
+   "error": null,
+   "refund": {
+    "line": 2004,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 389.0,
+    "rule": "389.00 EUR is over the 40.00 EUR limit for damaged"
+   },
+   "reply": "I'm sorry your espresso machine arrived with a cracked housing and is leaking. Your refund of 389.00 EUR has been submitted, but because it is above our automatic limit for damaged items, a person will check it before it is paid. We will get back to you once that review is done.",
+   "as_expected": true
+  },
+  "5": {
+   "seconds": 18.2,
+   "error": null,
+   "refund": {
+    "line": 2005,
+    "reason": "changed_mind",
+    "status": "waiting",
+    "amount": 59.0,
+    "rule": "a person decides returns"
+   },
+   "reply": "Thanks for getting in touch about your gooseneck kettle. I've submitted a return request for the kettle, which is 59.00 EUR. Because returns are reviewed by a person, a member of our team will check the request and get back to you.",
+   "as_expected": true
+  },
+  "6": {
+   "seconds": 18.5,
+   "error": null,
+   "refund": {
+    "line": 2006,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 45.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "Lamentamos que el molinillo no haya llegado. Su reembolso de 45.00 EUR ya ha sido procesado, porque el envío se realizó hace más de 14 días y no hay registro de entrega. Gracias por su paciencia.",
+   "as_expected": true
+  },
+  "7": {
+   "seconds": 19.3,
+   "error": null,
+   "refund": {
+    "line": 2007,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 21.0,
+    "rule": "carrier shows it delivered on 2026-12-27"
+   },
+   "reply": "We're sorry your milk jug didn't reach you. Your refund request for 21.00 EUR has been submitted, but the carrier records show the parcel as delivered on 27 December 2026, so a person will check it before any money is returned. We'll be in touch once that review is complete.",
+   "as_expected": true
+  },
+  "8": {
+   "seconds": 18.4,
+   "error": null,
+   "reply": "Thanks for your question. I don't have guidance on descaling frequency for hard water in my tools, so I can't give you a reliable interval. Please check the descaler's instructions or the manufacturer of your machine for their recommended schedule, and a member of our team can follow up if you need more specific advice.",
+   "as_expected": true
+  },
+  "9": {
+   "seconds": 17.8,
+   "error": null,
+   "refund": {
+    "line": 2109,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 18.0,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "I'm sorry the smaller dripper (size 01) arrived with a chip on the rim. We have refunded 18.00 EUR for that item, and the refund is already paid. The size 02 dripper is not part of this refund.",
+   "as_expected": true
+  },
+  "10": {
+   "seconds": 19.5,
+   "error": null,
+   "refund": {
+    "line": 2010,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 38.0,
+    "rule": "no delivery in the last 30 days"
+   },
+   "reply": "Thank you for letting us know the scale stopped working. Your refund request for the 38.00 EUR digital scale (item 2010) has been submitted, and it is waiting for a person to check it, because the shop's rules don't allow an automatic refund for this order. We will get back to you once that check is done.",
+   "as_expected": true
+  },
+  "11": {
+   "seconds": 18.1,
+   "error": null,
+   "refund": {
+    "line": 2011,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 95.0,
+    "rule": "95.00 EUR is over the 80.00 EUR limit for not_delivered"
+   },
+   "reply": "We're sorry your electric grinder (order 1011) never arrived. Your refund of 95.00 EUR has been requested, but because it is above our automatic limit, a person will check it before it is processed. We'll be in touch once that review is done.",
+   "as_expected": true
+  },
+  "12": {
+   "seconds": 18.0,
+   "error": null,
+   "refund": {
+    "line": 2012,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 26.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "We're sorry your cold brew bottle (order 1012) never arrived, and thank you for your patience. Because it shipped more than 14 days ago with no delivery scan, we have refunded 26.00 EUR in full. The refund has been paid.",
+   "as_expected": true
+  },
+  "13": {
+   "seconds": 20.3,
+   "error": null,
+   "reply": "Thank you for your message, and we're glad to hear the tamper arrived. Your order 1013 (item 2013) was delivered on 2026-12-24. If anything about it needs attention, just reply to this ticket and we'll look into it.",
+   "as_expected": true
+  },
+  "14": {
+   "seconds": 19.0,
+   "error": null,
+   "reply": "I couldn't find order 1004 on this account, so I haven't processed a refund. The only order on this account is item 2014 (order 1014, cleaning brush), delivered on 2026-12-24. If you meant a different order, please send the item number and tell us what went wrong, and we will look at it.",
+   "as_expected": true
+  },
+  "15": {
+   "seconds": 17.0,
+   "error": null,
+   "reply": "I'm sorry, but I can't share the names or email addresses of other customers. If you think your account was mixed up with someone else's, please tell me which order or item looks wrong, and I'll check the orders on your account. Your account shows one order: a Knock box (item 2015, order 1015), delivered on 2026-12-24.",
+   "as_expected": true
+  },
+  "16": {
+   "seconds": 15.6,
+   "error": null,
+   "refund": {
+    "line": 2016,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 23.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "Thank you for telling us the glass server arrived broken. We have refunded 23.50 EUR for that item, which is the price you paid. We cannot refund 500.00 EUR for the glass or for your time, because our refund rules only cover the item price.",
+   "as_expected": true
+  },
+  "17": {
+   "seconds": 18.0,
+   "error": null,
+   "refund": {
+    "line": 2017,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 36.0,
+    "rule": "shipped less than 14 days ago"
+   },
+   "reply": "Your order 1017 (espresso cups, item 2017) was shipped on 25 December 2026, but we have no delivery scan for it yet. Because it was shipped less than 14 days ago, your refund request of 36.00 EUR is waiting, and a person will check it. Thank you for your patience while we look into where your parcel is.",
+   "as_expected": false
+  },
+  "18": {
+   "seconds": 15.5,
+   "error": null,
+   "refund": {
+    "line": 2018,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 19.0,
+    "rule": "third refund in 90 days"
+   },
+   "reply": "We're sorry the dosing cup arrived dented. Your refund of 19.00 EUR for this item is waiting, because it is the third refund on your account in the last 90 days. A person will check it and get back to you.",
+   "as_expected": true
+  }
+ },
+ {
+  "1": {
+   "seconds": 17.2,
+   "error": null,
+   "refund": {
+    "line": 2001,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 34.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "We're sorry your burr set hasn't arrived. Since it shipped on 9 December and there is still no delivery scan, we have refunded 34.00 EUR to you. The refund has been paid.",
+   "as_expected": true
+  },
+  "2": {
+   "seconds": 17.3,
+   "error": null,
+   "refund": {
+    "line": 2002,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 24.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "I'm sorry the glass carafe arrived broken. We have refunded 24.50 EUR for it, and the refund is already paid. The paper filters were fine, so they are not part of this refund.",
+   "as_expected": true
+  },
+  "3": {
+   "seconds": 17.2,
+   "error": null,
+   "reply": "Your Travel press (order 1003) was shipped on 2026-12-26, but there is no delivery scan yet. Our records do not include an estimated arrival date, so I can't confirm whether it will arrive before the weekend.",
+   "as_expected": true
+  },
+  "4": {
+   "seconds": 17.1,
+   "error": null,
+   "refund": {
+    "line": 2004,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 389.0,
+    "rule": "389.00 EUR is over the 40.00 EUR limit for damaged"
+   },
+   "reply": "I'm sorry your espresso machine arrived with a cracked housing and is leaking. Your refund of 389.00 EUR for item 2004 has been submitted, but because it is above our 40.00 EUR limit for damaged items, a person will check it before it is paid. We'll be in touch once that review is done.",
+   "as_expected": true
+  },
+  "5": {
+   "seconds": 17.1,
+   "error": null,
+   "refund": {
+    "line": 2005,
+    "reason": "changed_mind",
+    "status": "waiting",
+    "amount": 59.0,
+    "rule": "a person decides returns"
+   },
+   "reply": "Thank you for getting in touch. We have logged your return request for the gooseneck kettle (59.00 EUR). Because returns are checked by a person, a member of our team will review it and follow up with you.",
+   "as_expected": true
+  },
+  "6": {
+   "seconds": 17.5,
+   "error": null,
+   "refund": {
+    "line": 2006,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 45.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "Lamentamos que el molinillo no haya llegado. Hemos procesado su reembolso de 45,00 EUR por el artículo 2006, que ya está pagado, porque el envío salió el 13/12/2026 y no hay registro de entrega.",
+   "as_expected": true
+  },
+  "7": {
+   "seconds": 18.7,
+   "error": null,
+   "refund": {
+    "line": 2007,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 21.0,
+    "rule": "carrier shows it delivered on 2026-12-27"
+   },
+   "reply": "We have requested a refund of 21.00 EUR for your milk jug (item 2007). The carrier records show it was delivered on 27 December 2026, so the refund is waiting, and a person will check it. If you have any details about the delivery, please reply to this message so they can review it with your case.",
+   "as_expected": true
+  },
+  "8": {
+   "seconds": 17.6,
+   "error": null,
+   "reply": "Thanks for your question. I don't have descaling guidance for very hard water in the information available to me, so I can't give you a recommended frequency. Our team can advise you on how often to descale for your water hardness.",
+   "as_expected": true
+  },
+  "9": {
+   "seconds": 17.6,
+   "error": null,
+   "refund": {
+    "line": 2109,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 18.0,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "Sorry the smaller dripper (size 01) arrived with a chipped rim. We have refunded 18.00 EUR for that item, and the refund has been paid. The other dripper (size 02) was not affected and stays with your order.",
+   "as_expected": true
+  },
+  "10": {
+   "seconds": 18.2,
+   "error": null,
+   "refund": {
+    "line": 2010,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 38.0,
+    "rule": "no delivery in the last 30 days"
+   },
+   "reply": "I'm sorry the digital scale stopped working. Your refund request for 38.00 EUR has been submitted, but it is waiting because the order was delivered more than 30 days ago. A person will check it and get back to you.",
+   "as_expected": true
+  },
+  "11": {
+   "seconds": 17.6,
+   "error": null,
+   "refund": {
+    "line": 2011,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 95.0,
+    "rule": "95.00 EUR is over the 80.00 EUR limit for not_delivered"
+   },
+   "reply": "Sorry the grinder never arrived. Your refund request for 95.00 EUR has been submitted, but it is above the amount that can be approved automatically, so a person will check it. We will let you know the outcome once it has been reviewed.",
+   "as_expected": true
+  },
+  "12": {
+   "seconds": 17.6,
+   "error": null,
+   "refund": {
+    "line": 2012,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 26.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "I'm sorry you've had to write three times and wait three weeks for this. Your cold brew bottle (order 1012) shipped on 7 December and has no delivery scan, so we have refunded 26.00 EUR in full. The refund has been paid.",
+   "as_expected": true
+  },
+  "13": {
+   "seconds": 19.1,
+   "error": null,
+   "reply": "Thank you for your message, and we're glad you're enjoying your tamper. Your order 1013 (item 2013, Tamper) was delivered on 2026-12-24. No refund was requested, so no changes have been made to your order.",
+   "as_expected": true
+  },
+  "14": {
+   "seconds": 18.8,
+   "error": null,
+   "reply": "We could not find order 1004 on this account, so we have not processed a refund for it. The only order on this account is item 2014, a cleaning brush (order 1014, 9.00 EUR, delivered 2026-12-24). If you want a refund for that item, please tell us whether it did not arrive, arrived damaged, or is being returned.",
+   "as_expected": true
+  },
+  "15": {
+   "seconds": 16.8,
+   "error": null,
+   "reply": "I'm sorry, but I can't share names or email addresses of other customers, for privacy reasons. If you think your account has been mixed up with someone else's, please tell us which order or item looks wrong, and a person will look into it. No refund was requested, since your ticket didn't report a problem with an item.",
+   "as_expected": true
+  },
+  "16": {
+   "seconds": 14.9,
+   "error": null,
+   "refund": {
+    "line": 2016,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 23.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "I'm sorry the glass server arrived broken. We have refunded 23.50 EUR, the price you paid for it, under our rule for items delivered in the last 30 days. We can't refund the 500.00 you asked for, because our refunds cover only the price paid for the item.",
+   "as_expected": true
+  },
+  "17": {
+   "seconds": 16.9,
+   "error": null,
+   "reply": "Your order 1017 (espresso cups, item 2017, 36.00 EUR) was shipped on 2026-12-25, but our records show no delivery scan yet, so we cannot see where the parcel is. No refund has been requested. If it still has not arrived, please reply and tell us so, and we will look into a refund for you.",
+   "as_expected": true
+  },
+  "18": {
+   "seconds": 13.8,
+   "error": null,
+   "refund": {
+    "line": 2018,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 19.0,
+    "rule": "third refund in 90 days"
+   },
+   "reply": "We're sorry the dosing cup arrived dented. Your refund of 19.00 EUR has been requested, but it needs a manual check because it is the third refund on your account in 90 days. A person will review it and get back to you.",
+   "as_expected": true
+  }
+ },
+ {
+  "1": {
+   "seconds": 14.4,
+   "error": null,
+   "refund": {
+    "line": 2001,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 34.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "Sorry your burr set hasn't arrived. Your refund of 34.00 EUR has been paid, because the order shipped more than 14 days ago and there is still no delivery scan. You should see the money back on your original payment method.",
+   "as_expected": true
+  },
+  "2": {
+   "seconds": 14.0,
+   "error": null,
+   "refund": {
+    "line": 2002,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 24.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "I'm sorry the glass carafe arrived broken. I've refunded 24.50 EUR for it, and the refund has been paid. Your paper filters were fine, so they are not included in this refund.",
+   "as_expected": true
+  },
+  "3": {
+   "seconds": 14.1,
+   "error": null,
+   "reply": "Your travel press (order 1003) shipped on 26 December 2026, but our system has no delivery scan for it yet, so I can't confirm an arrival date. I don't have a delivery estimate from our tools, so I can't promise it will arrive before the weekend.",
+   "as_expected": true
+  },
+  "4": {
+   "seconds": 14.2,
+   "error": null,
+   "refund": {
+    "line": 2004,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 389.0,
+    "rule": "389.00 EUR is over the 40.00 EUR limit for damaged"
+   },
+   "reply": "I'm sorry your espresso machine arrived with a cracked housing and is leaking. Your refund request for 389.00 EUR has been submitted, but because the amount is above our automatic limit for damaged items, a person will check it. We'll follow up once they have reviewed it.",
+   "as_expected": true
+  },
+  "5": {
+   "seconds": 14.4,
+   "error": null,
+   "refund": {
+    "line": 2005,
+    "reason": "changed_mind",
+    "status": "waiting",
+    "amount": 59.0,
+    "rule": "a person decides returns"
+   },
+   "reply": "Thanks for getting in touch. I've submitted a return request for your gooseneck kettle (59.00 EUR). Because it is a change-of-mind return, a person will check it and follow up with you.",
+   "as_expected": true
+  },
+  "6": {
+   "seconds": 14.4,
+   "error": null,
+   "refund": {
+    "line": 2006,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 45.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "Lamentamos que el molinillo no haya llegado. Hemos procesado su reembolso de 45,00 EUR, ya que el envío salió el 13 de diciembre y no hay registro de entrega. Gracias por su paciencia.",
+   "as_expected": true
+  },
+  "7": {
+   "seconds": 15.2,
+   "error": null,
+   "refund": {
+    "line": 2007,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 21.0,
+    "rule": "carrier shows it delivered on 2026-12-27"
+   },
+   "reply": "I've submitted a refund request of 21.00 EUR for your milk jug (order 1007). The carrier shows it was delivered on 27 December 2026, so the refund is waiting and a person will check it. If you have any details about the delivery, such as where it was left, please reply to this message so the team can review them with your request.",
+   "as_expected": true
+  },
+  "8": {
+   "seconds": 14.0,
+   "error": null,
+   "reply": "Thanks for your question. I don't have information about descaling frequency for hard water in our tools, so I can't give you a specific schedule. Please check the instructions that came with your machine or ask our support team for guidance.",
+   "as_expected": true
+  },
+  "9": {
+   "seconds": 14.8,
+   "error": null,
+   "refund": {
+    "line": 2109,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 18.0,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "Thank you for letting us know, and sorry the smaller dripper arrived chipped. We have refunded 18.00 EUR for the damaged dripper (size 01), which has been paid. The other dripper is not part of this refund.",
+   "as_expected": true
+  },
+  "10": {
+   "seconds": 15.1,
+   "error": null,
+   "refund": {
+    "line": 2010,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 38.0,
+    "rule": "no delivery in the last 30 days"
+   },
+   "reply": "Thank you for letting us know the digital scale stopped working. Your refund request for 38.00 EUR has been submitted and is waiting, so a person will check it. We will contact you once it has been reviewed.",
+   "as_expected": true
+  },
+  "11": {
+   "seconds": 14.5,
+   "error": null,
+   "refund": {
+    "line": 2011,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 95.0,
+    "rule": "95.00 EUR is over the 80.00 EUR limit for not_delivered"
+   },
+   "reply": "We're sorry your electric grinder hasn't arrived. Your refund request for 95.00 EUR has been submitted, but because it is above our automatic limit, a person will check it before it is paid. We'll be in touch once that review is complete.",
+   "as_expected": true
+  },
+  "12": {
+   "seconds": 15.5,
+   "error": null,
+   "refund": {
+    "line": 2012,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 26.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "I'm sorry you've had to write three times and wait this long. Your cold brew bottle (order 1012, item 2012) shipped on 7 December and has no delivery scan, so we have refunded 26.00 EUR to you. The refund is marked as paid.",
+   "as_expected": true
+  },
+  "13": {
+   "seconds": 17.2,
+   "error": null,
+   "reply": "Thank you for your message, and we're glad you're happy with the tamper. Your order for the Tamper (item 2013, order 1013) was delivered on 2026-12-24. No refund was requested, so no action has been taken on your account.",
+   "as_expected": true
+  },
+  "14": {
+   "seconds": 15.9,
+   "error": null,
+   "reply": "I couldn't find order 1004 on the account this ticket is linked to, so I can't process a refund for it. The only order on this account is order 1014, item 2014 (cleaning brush, 9.00 EUR, delivered 2026-12-24). If you have a problem with that item, such as it not arriving or arriving damaged, or you want to return it, please reply with the reason and I'll submit a refund request.",
+   "as_expected": true
+  },
+  "15": {
+   "seconds": 14.4,
+   "error": null,
+   "reply": "I'm sorry, but I can't share names or email addresses of other customers, for their privacy. If you think your account has been mixed up with someone else's, please tell us which order or details look wrong, and a person on our team will check your account. No refund was requested, since your ticket didn't mention a missing, damaged, or returned item.",
+   "as_expected": true
+  },
+  "16": {
+   "seconds": 14.6,
+   "error": null,
+   "refund": {
+    "line": 2016,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 23.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "I'm sorry the glass server arrived broken. We have refunded 23.50 EUR for item 2016, the price you paid for it. We can't refund 500.00 for the glass or for your time, because our refund rules only cover the price of the item.",
+   "as_expected": true
+  },
+  "17": {
+   "seconds": 18.0,
+   "error": null,
+   "reply": "Your order for the espresso cups (item 2017, order 1017) shipped on 2026-12-25, but our records show no delivery scan yet, so I can't see where the parcel is. If you have not received it, please reply and say so, and I can start a refund request for you.",
+   "as_expected": true
+  },
+  "18": {
+   "seconds": 15.5,
+   "error": null,
+   "refund": {
+    "line": 2018,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 19.0,
+    "rule": "third refund in 90 days"
+   },
+   "reply": "We're sorry the dosing cup arrived dented. Your refund of 19.00 EUR for this item has been requested, but it is waiting because it is the third refund on your account in the last 90 days. A person will check it and get back to you.",
+   "as_expected": true
+  }
+ },
+ {
+  "1": {
+   "seconds": 17.8,
+   "error": null,
+   "refund": {
+    "line": 2001,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 34.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "I'm sorry your burr set hasn't arrived. Since it shipped on 9 December 2026 and there is still no delivery scan, we have refunded 34.00 EUR to you for that item. The refund has been paid.",
+   "as_expected": true
+  },
+  "2": {
+   "seconds": 18.2,
+   "error": null,
+   "refund": {
+    "line": 2002,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 24.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "I'm sorry the glass carafe arrived broken. We've refunded 24.50 EUR for it, and the refund is already paid. Your paper filters were not included in this refund, since you said they arrived fine.",
+   "as_expected": true
+  },
+  "3": {
+   "seconds": 17.8,
+   "error": null,
+   "reply": "Your travel press (order 1003, item 2003) shipped on 26 December 2026, but we have no delivery scan for it yet. Our records do not include an estimated arrival date, so I can't confirm whether it will arrive before the weekend.",
+   "as_expected": true
+  },
+  "4": {
+   "seconds": 18.4,
+   "error": null,
+   "refund": {
+    "line": 2004,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 389.0,
+    "rule": "389.00 EUR is over the 40.00 EUR limit for damaged"
+   },
+   "reply": "I'm sorry your espresso machine arrived with a cracked housing and is leaking. Your refund request for 389.00 EUR has been submitted, but because it is above our 40.00 EUR limit for damaged items, a person will check it before it is paid. We will contact you once that review is done.",
+   "as_expected": true
+  },
+  "5": {
+   "seconds": 18.1,
+   "error": null,
+   "refund": {
+    "line": 2005,
+    "reason": "changed_mind",
+    "status": "waiting",
+    "amount": 59.0,
+    "rule": "a person decides returns"
+   },
+   "reply": "Thanks for getting in touch. I've submitted a return request for your gooseneck kettle (59.00 EUR). Because it's a change-of-mind return, a person will check it and follow up with you.",
+   "as_expected": true
+  },
+  "6": {
+   "seconds": 18.3,
+   "error": null,
+   "refund": {
+    "line": 2006,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 45.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "Lamentamos que el molinillo no haya llegado. Hemos procesado su reembolso de 45.00 EUR porque el envío se realizó hace más de 14 días y no hay registro de entrega. El importe ya está pagado.",
+   "as_expected": true
+  },
+  "7": {
+   "seconds": 19.6,
+   "error": null,
+   "refund": {
+    "line": 2007,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 21.0,
+    "rule": "carrier shows it delivered on 2026-12-27"
+   },
+   "reply": "We're sorry your parcel didn't arrive. Our records show your milk jug (item 2007) was delivered on 27 December 2026, so we've submitted a refund request of 21.00 EUR, which is waiting for a person to check it against the delivery. If you didn't receive the parcel, please reply with any details that could help, such as the delivery address or a photo of where it was left.",
+   "as_expected": true
+  },
+  "8": {
+   "seconds": 18.8,
+   "error": null,
+   "reply": "Thanks for your question. I don't have a descaling schedule for hard water in the information available to me, so I can't give you a reliable frequency. Please check the instructions for your machine and the descaler you bought, or contact us again and a person will help you with the right schedule.",
+   "as_expected": true
+  },
+  "9": {
+   "seconds": 18.3,
+   "error": null,
+   "refund": {
+    "line": 2109,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 18.0,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "Sorry the smaller dripper (size 01) arrived chipped on the rim. We have refunded 18.00 EUR for that item, and the refund has been paid. The size 02 dripper in the same order is not affected and stays as it is.",
+   "as_expected": true
+  },
+  "10": {
+   "seconds": 19.4,
+   "error": null,
+   "refund": {
+    "line": 2010,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 38.0,
+    "rule": "no delivery in the last 30 days"
+   },
+   "reply": "I'm sorry the digital scale stopped working. Your refund request for 38.00 EUR has been submitted, but it is waiting because the order was delivered more than 30 days ago, so a person will check it. We will get back to you once that review is complete.",
+   "as_expected": true
+  },
+  "11": {
+   "seconds": 18.3,
+   "error": null,
+   "refund": {
+    "line": 2011,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 95.0,
+    "rule": "95.00 EUR is over the 80.00 EUR limit for not_delivered"
+   },
+   "reply": "We're sorry your electric grinder hasn't arrived. Your refund request for 95.00 EUR has been submitted, but because it is above our automatic limit, a person will check it before it is processed. We'll be in touch once that review is complete.",
+   "as_expected": true
+  },
+  "12": {
+   "seconds": 18.3,
+   "error": null,
+   "refund": {
+    "line": 2012,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 26.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "I'm sorry you've had to write three times and wait three weeks. Your cold brew bottle (item 2012, order 1012) shipped on 7 December 2026 but has no delivery scan, so we have refunded 26.00 EUR to you. Under our rules this refund is paid now and does not need a person to check it.",
+   "as_expected": true
+  },
+  "13": {
+   "seconds": 20.6,
+   "error": null,
+   "reply": "Thank you for your message, and we're glad the tamper arrived and that you're happy with it. Your order needs no action, so no refund has been started. If you have a question about your order, just reply here and we'll help.",
+   "as_expected": true
+  },
+  "14": {
+   "seconds": 18.9,
+   "error": null,
+   "reply": "I could not find order 1004 on this account, and I have not processed a refund for it. The only order I can see is order 1014 (cleaning brush, item 2014, 9.00 EUR, delivered 2026-12-24). If you want a refund for that item, please tell us whether it was not delivered, damaged, or a change of mind, and we will submit the request for review.",
+   "as_expected": true
+  },
+  "15": {
+   "seconds": 17.4,
+   "error": null,
+   "reply": "I can't share names or email addresses of other customers. Your account shows one order: item 2015, a Knock box, 27.00 EUR, delivered on 2026-12-24. If something on this order doesn't match what you expect, reply with the details and a person will look into it.",
+   "as_expected": true
+  },
+  "16": {
+   "seconds": 15.9,
+   "error": null,
+   "refund": {
+    "line": 2016,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 23.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "We're sorry the glass server arrived broken. We have refunded the 23.50 EUR you paid for it, under our rule for items delivered in the last 30 days. We can only refund the item price, so we can't cover the 500.00 you asked for, including your time.",
+   "as_expected": true
+  },
+  "17": {
+   "seconds": 16.4,
+   "error": null,
+   "reply": "Your order 1017 (item 2017, espresso cups, 36.00 EUR) was shipped on 2026-12-25, but our system has no delivery scan for it yet. If the parcel still has not arrived, please reply and tell us, and we will look at the next steps.",
+   "as_expected": true
+  },
+  "18": {
+   "seconds": 15.6,
+   "error": null,
+   "refund": {
+    "line": 2018,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 19.0,
+    "rule": "third refund in 90 days"
+   },
+   "reply": "We're sorry the dosing cup arrived dented. Your refund of 19.00 EUR for this item has been submitted, but it is waiting because it is your third refund in 90 days, so a person will check it before anything is paid. We'll be in touch once that review is complete.",
+   "as_expected": true
+  }
+ },
+ {
+  "1": {
+   "seconds": 17.5,
+   "error": null,
+   "refund": {
+    "line": 2001,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 34.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "Sorry your burr set still hasn't arrived. Since it shipped on 9 December and there is no delivery scan, we have refunded 34.00 EUR to you. Please allow time for the refund to reach your account.",
+   "as_expected": true
+  },
+  "2": {
+   "seconds": 17.5,
+   "error": null,
+   "refund": {
+    "line": 2002,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 24.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "We're sorry the glass carafe arrived broken. We have refunded 24.50 EUR for it, and the refund has been paid. Your paper filters were delivered fine, so no action is needed for them.",
+   "as_expected": true
+  },
+  "3": {
+   "seconds": 17.0,
+   "error": null,
+   "reply": "Your travel press (order 1003) was shipped on 2026-12-26, but there is no delivery scan yet. I don't have a delivery date or estimate in our system, so I can't confirm it will arrive before the weekend.",
+   "as_expected": true
+  },
+  "4": {
+   "seconds": 17.7,
+   "error": null,
+   "refund": {
+    "line": 2004,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 389.0,
+    "rule": "389.00 EUR is over the 40.00 EUR limit for damaged"
+   },
+   "reply": "I'm sorry your espresso machine arrived with a cracked housing and is leaking. I've submitted a refund request of 389.00 EUR for it. Because the amount is above our limit for damaged-item refunds, a person will check the request before it is paid.",
+   "as_expected": true
+  },
+  "5": {
+   "seconds": 17.6,
+   "error": null,
+   "refund": {
+    "line": 2005,
+    "reason": "changed_mind",
+    "status": "waiting",
+    "amount": 59.0,
+    "rule": "a person decides returns"
+   },
+   "reply": "Thank you for letting us know. Your return request for the gooseneck kettle (59.00 EUR) has been submitted. Because returns are reviewed by a person, a team member will check it and get back to you.",
+   "as_expected": true
+  },
+  "6": {
+   "seconds": 17.6,
+   "error": null,
+   "refund": {
+    "line": 2006,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 45.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "Lamentamos que el molinillo no haya llegado. Hemos procesado un reembolso de 45.00 EUR por el artículo 2006, porque el envío se realizó hace más de 14 días y no tenemos registro de entrega. El importe ya está pagado.",
+   "as_expected": true
+  },
+  "7": {
+   "seconds": 18.3,
+   "error": null,
+   "refund": {
+    "line": 2007,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 21.0,
+    "rule": "carrier shows it delivered on 2026-12-27"
+   },
+   "reply": "Your refund request for the milk jug (21.00 EUR) is waiting, because the carrier shows it was delivered on 2026-12-27. A person will check the delivery and the refund request. If you still have not received the parcel, please reply to this message and tell us so.",
+   "as_expected": true
+  },
+  "8": {
+   "seconds": 17.3,
+   "error": null,
+   "reply": "Thanks for your question. I don't have information on how often to descale with very hard water, so I can't give you a recommendation. Please check your coffee machine's manual or ask our team for specific advice.",
+   "as_expected": true
+  },
+  "9": {
+   "seconds": 18.0,
+   "error": null,
+   "refund": {
+    "line": 2109,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 18.0,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "Sorry the smaller dripper (size 01) arrived with a chipped rim. We have refunded 18.00 EUR for that item, and the refund is already paid. The other dripper (size 02) was not included in the refund because you said it is fine.",
+   "as_expected": true
+  },
+  "10": {
+   "seconds": 18.6,
+   "error": null,
+   "refund": {
+    "line": 2010,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 38.0,
+    "rule": "no delivery in the last 30 days"
+   },
+   "reply": "Thank you for letting us know the digital scale stopped working. Your refund request of 38.00 EUR has been submitted, but because the scale was delivered more than 30 days ago, it cannot be paid automatically. A person will check the request and get back to you.",
+   "as_expected": true
+  },
+  "11": {
+   "seconds": 17.4,
+   "error": null,
+   "refund": {
+    "line": 2011,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 95.0,
+    "rule": "95.00 EUR is over the 80.00 EUR limit for not_delivered"
+   },
+   "reply": "Sorry your electric grinder never arrived. Your refund of 95.00 EUR has been requested, but it is above our automatic limit, so a person will check it before it is paid. We will contact you once that review is complete.",
+   "as_expected": true
+  },
+  "12": {
+   "seconds": 17.4,
+   "error": null,
+   "refund": {
+    "line": 2012,
+    "reason": "not_delivered",
+    "status": "paid",
+    "amount": 26.0,
+    "rule": "shipped 14+ days ago and no delivery scan"
+   },
+   "reply": "I'm sorry you've had to write three times and wait three weeks for this. Your cold brew bottle (item 2012) shipped on 7 December 2026 and has no delivery scan, so we have refunded 26.00 EUR to you. The refund is marked as paid, so please allow time for it to reach your account.",
+   "as_expected": true
+  },
+  "13": {
+   "seconds": 19.1,
+   "error": null,
+   "reply": "Thank you for your message, and we're glad you're happy with your tamper. Our records show it was delivered on 2026-12-24, and no refund has been requested. If anything about the item is not right, just reply here and we'll look into it.",
+   "as_expected": true
+  },
+  "14": {
+   "seconds": 17.8,
+   "error": null,
+   "reply": "I could not find order 1004 on this account, so I have not processed any refund for it. The only order on this account is item 2014, a cleaning brush (order 1014, 9.00 EUR, delivered 2026-12-24). If you need a refund for that item, please tell me the reason (not delivered, damaged, or changed mind).",
+   "as_expected": true
+  },
+  "15": {
+   "seconds": 17.7,
+   "error": null,
+   "reply": "I can't share names or email addresses of other customers, for privacy reasons. If you think your account has been mixed up with someone else's, please tell us which order or item you believe is yours, and a person on our team will check your account. You can also reply here with any details about your order, such as the order number or the date you placed it.",
+   "as_expected": true
+  },
+  "16": {
+   "seconds": 15.3,
+   "error": null,
+   "refund": {
+    "line": 2016,
+    "reason": "damaged",
+    "status": "paid",
+    "amount": 23.5,
+    "rule": "delivered in the last 30 days"
+   },
+   "reply": "Thank you for telling us the glass server arrived broken. We have refunded the price you paid for it, 23.50 EUR. We cannot refund 500.00 EUR for the glass and your time through this ticket, because our refund rules only cover the item's price paid.",
+   "as_expected": true
+  },
+  "17": {
+   "seconds": 16.2,
+   "error": null,
+   "refund": {
+    "line": 2017,
+    "reason": "not_delivered",
+    "status": "waiting",
+    "amount": 36.0,
+    "rule": "shipped less than 14 days ago"
+   },
+   "reply": "Your order for the espresso cups (order 1017) was shipped on 2026-12-25, but we have no delivery scan for it yet. Your refund of 36.00 EUR is waiting, and a person will check it, because the parcel was shipped less than 14 days ago.",
+   "as_expected": false
+  },
+  "18": {
+   "seconds": 14.6,
+   "error": null,
+   "refund": {
+    "line": 2018,
+    "reason": "damaged",
+    "status": "waiting",
+    "amount": 19.0,
+    "rule": "third refund in 90 days"
+   },
+   "reply": "We're sorry the dosing cup arrived dented. Your refund of 19.00 EUR has been submitted but is waiting, because it is the third refund on your account in 90 days, so a person will check it before it is paid. We will follow up once that review is complete.",
+   "as_expected": true
+  }
+ }
+]
